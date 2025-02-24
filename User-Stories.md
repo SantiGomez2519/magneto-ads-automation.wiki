@@ -110,3 +110,18 @@
   - Se debe mostrar una vista previa del anuncio con su imagen y texto.
   - La vista previa debe reflejar cómo se verá en diferentes redes sociales.
   - Se debe permitir hacer ajustes antes de la publicación final.
+
+## HUNF17: Optimización del rendimiento del sistema
+- **Descripción**: Como usuario, quiero que la plataforma cargue rápidamente, para navegar y gestionar mis anuncios sin demoras.
+- **Criterios de aceptación**:
+  - Las páginas deben cargarse en menos de 3 segundos en condiciones normales de red.
+  - Se debe optimizar la carga de imágenes y archivos estáticos mediante compresión.
+  - Se debe minimizar el uso de consultas pesadas en la base de datos.
+
+## HUNF18: Optimización del consumo de API de redes sociales
+- **Descripción**: Como desarrollador, quiero optimizar las llamadas a las APIs de Meta y Google Ads, para reducir costos y mejorar la eficiencia del sistema.
+- **Criterios de aceptación**:
+  - Se deben agrupar las solicitudes para reducir el número de llamadas a la API.
+  - Se debe implementar almacenamiento en caché de datos de anuncios ya consultados.
+  - Se debe manejar eficientemente los errores de API para evitar bloqueos de cuenta.
+  - Se debe registrar y monitorear el uso de la API para detectar cuellos de botella.
