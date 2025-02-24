@@ -133,7 +133,7 @@
   - Se deben considerar factores como edad, ubicación, intereses y comportamiento de usuarios en campañas anteriores.
   - El usuario debe poder aceptar, modificar o descartar la segmentación recomendada.
 
-HU20: API centralizada para la publicación de anuncios en redes sociales
+## HU20: API centralizada para la publicación de anuncios en redes sociales
 - **Descripción**: Como desarrollador, quiero una API centralizada que gestione la publicación de anuncios en múltiples redes sociales, para simplificar la integración y administración de campañas publicitarias.
 - **Criterios de aceptación**:
   - La API debe permitir la publicación de anuncios en Meta y Google Ads desde un solo punto de control.
