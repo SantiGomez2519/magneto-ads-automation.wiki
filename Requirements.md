@@ -1,0 +1,12 @@
+- **R1**: Crear AD
+- **R2**: Editar AD
+- **R3**: Listar ADS
+- **R4**: Eliminar AD
+- **R5**: Programar publicación automática
+- **R6**: Integrar con API de redes sociales
+- **R7**: Configurar reglas de publicación
+- **R8**: Dashboard de interacciones
+- **R9**: Notificaciones automáticas
+- **R10**: Reportes detallados de rendimiento
+- **R11**: Interfaz intuitiva
+- **R12**: Protección y seguridad de los datos
