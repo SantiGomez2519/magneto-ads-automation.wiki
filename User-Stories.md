@@ -125,3 +125,18 @@
   - Se debe implementar almacenamiento en caché de datos de anuncios ya consultados.
   - Se debe manejar eficientemente los errores de API para evitar bloqueos de cuenta.
   - Se debe registrar y monitorear el uso de la API para detectar cuellos de botella.
+
+## HU19: Segmentación inteligente con Machine Learning
+- **Descripción**: Como usuario, quiero que el sistema utilice Machine Learning para recomendar la mejor segmentación de mi anuncio, para maximizar su alcance y efectividad.
+- **Criterios de aceptación**:
+  - El sistema debe analizar datos históricos de anuncios y su rendimiento para generar recomendaciones de segmentación.
+  - Se deben considerar factores como edad, ubicación, intereses y comportamiento de usuarios en campañas anteriores.
+  - El usuario debe poder aceptar, modificar o descartar la segmentación recomendada.
+
+HU20: API centralizada para la publicación de anuncios en redes sociales
+- **Descripción**: Como desarrollador, quiero una API centralizada que gestione la publicación de anuncios en múltiples redes sociales, para simplificar la integración y administración de campañas publicitarias.
+- **Criterios de aceptación**:
+  - La API debe permitir la publicación de anuncios en Meta y Google Ads desde un solo punto de control.
+  - Se debe proporcionar una estructura de datos estandarizada para enviar anuncios sin necesidad de adaptar el formato a cada plataforma.
+  - La API debe manejar autenticación segura y permisos para cada red social.
+  - Se debe registrar el estado de cada anuncio publicado, indicando si fue exitoso o si hubo errores.
