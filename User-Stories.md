@@ -113,7 +113,7 @@
   - La API debe manejar autenticación segura y permisos para cada red social.
   - Se debe registrar el estado de cada anuncio publicado, indicando si fue exitoso o si hubo errores.
 
-## HUNF117: Interfaz intuitiva
+## HUNF17: Interfaz intuitiva
 - **Descripción**: Como usuario, quiero que la interfaz de la plataforma sea clara, moderna e intuitiva, para facilitar la gestión de mis anuncios.
 - **Criterio de aceptación**:
   - La interfaz debe seguir principios de diseño UX/UI para mejorar la usabilidad.
