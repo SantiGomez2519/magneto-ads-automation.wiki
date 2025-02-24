@@ -77,12 +77,11 @@
   - Se debe ofrecer la opción de exportar reportes en formatos CSV.
   - Los reportes deben incluir gráficos visuales para facilitar la interpretación de datos.
 
-## HU12: Registro de usuario
-- **Descripción**: Como nuevo usuario, quiero poder registrarme en la plataforma proporcionando mis datos, para acceder a las funcionalidades del sistema.
+## HU12: Gestión de credenciales por parte del administrador
+- **Descripción**: Como administrador, quiero poder generar y asignar credenciales de acceso a usuarios autorizados, para garantizar que solo las personas permitidas puedan ingresar a la plataforma.
 - **Criterio de aceptación**:
-  - El sistema debe permitir el registro con nombre, correo electrónico y contraseña.
-  - Se debe validar que el correo electrónico no esté registrado previamente.
-  - La contraseña debe cumplir con requisitos mínimos de seguridad (mínimo 8 caracteres, una mayúscula y un número).
+  - El sistema debe permitir a los administradores crear nuevas cuentas de usuario asignando credenciales.
+  - Solo los usuarios con credenciales generadas por el administrador podrán iniciar sesión en la plataforma.
 
 ## HU13: Inicio de sesión
 - **Descripción**: Como usuario registrado, quiero poder iniciar sesión en la plataforma con mis credenciales, para acceder a mi cuenta de manera segura.
