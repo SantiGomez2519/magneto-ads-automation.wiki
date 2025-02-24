@@ -30,7 +30,7 @@
 - **Descripción**: 
 - **Criterio de aceptación**: 
 
-## HU9: Notificaciones automáticas}
+## HU9: Notificaciones automáticas
 - **Descripción**: 
 - **Criterio de aceptación**: 
 
