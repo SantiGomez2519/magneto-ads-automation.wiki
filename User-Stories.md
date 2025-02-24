@@ -1,12 +1,12 @@
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
-- **HU1**:
+- **HU1**: Crear AD
+- **HU2**: Editar AD
+- **HU3**: Listar ADS
+- **HU4**: Eliminar AD
+- **HU5**: Programar publicación automática
+- **HU6**: Integrar con API de redes sociales
+- **HU7**: Configurar reglas de publicación
+- **HU8**: Dashboard de interacciones
+- **HU9**: Notificaciones automáticas
+- **HU10**: Reportes detallados de rendimiento
+- **HUNF11**: Interfaz intuitiva
+- **HUNF12**: Protección y seguridad de los datos
