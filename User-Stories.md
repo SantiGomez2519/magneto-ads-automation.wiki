@@ -79,3 +79,24 @@
 - **Criterio de aceptación**:
   - Se debe implementar autenticación segura para el acceso a la plataforma.
   - Los datos de los anuncios y usuarios deben almacenarse de forma cifrada.
+
+## HU13: Registro de usuario
+- **Descripción**: Como nuevo usuario, quiero poder registrarme en la plataforma proporcionando mis datos, para acceder a las funcionalidades del sistema.
+- **Criterio de aceptación**:
+  - El sistema debe permitir el registro con nombre, correo electrónico y contraseña.
+  - Se debe validar que el correo electrónico no esté registrado previamente.
+  - La contraseña debe cumplir con requisitos mínimos de seguridad (mínimo 8 caracteres, una mayúscula y un número).
+
+## HU14: Inicio de sesión
+- **Descripción**: Como usuario registrado, quiero poder iniciar sesión en la plataforma con mis credenciales, para acceder a mi cuenta de manera segura.
+- **Criterio de aceptación**:
+  - El sistema debe permitir iniciar sesión con correo y contraseña.
+  - Si las credenciales son incorrectas, se debe mostrar un mensaje de error sin especificar cuál dato es incorrecto.
+
+## HU15: Vista previa de anuncios
+- **Descripción**: Como usuario, quiero ver una vista previa de mis anuncios antes de publicarlos, para asegurarme de que se vean correctamente.
+
+- **Criterios de aceptación**:
+  - Se debe mostrar una vista previa del anuncio con su imagen y texto.
+  - La vista previa debe reflejar cómo se verá en diferentes redes sociales.
+  - Se debe permitir hacer ajustes antes de la publicación final.
