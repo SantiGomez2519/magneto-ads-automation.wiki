@@ -1,3 +1,3 @@
 # Welcome to the Magneto-ADS-Automation wiki!
 
-(Requirements)[Requirements]
+[Requirements](Requirements)
