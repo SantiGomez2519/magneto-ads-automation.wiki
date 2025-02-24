@@ -77,33 +77,20 @@
   - Se debe ofrecer la opción de exportar reportes en formatos CSV.
   - Los reportes deben incluir gráficos visuales para facilitar la interpretación de datos.
 
-## HUNF12: Interfaz intuitiva
-- **Descripción**: Como usuario, quiero que la interfaz de la plataforma sea clara, moderna e intuitiva, para facilitar la gestión de mis anuncios.
-- **Criterio de aceptación**:
-  - La interfaz debe seguir principios de diseño UX/UI para mejorar la usabilidad.
-  - Los botones y acciones deben estar claramente etiquetados y ser accesibles.
-  - Se debe permitir la navegación fluida entre secciones sin recargar la página.
-
-## HUNF13: Protección y seguridad de los datos
-- **Descripción**: Como usuario, quiero que mis datos y anuncios estén protegidos, para evitar accesos no autorizados y cumplir con normativas de seguridad.
-- **Criterio de aceptación**:
-  - Se debe implementar autenticación segura para el acceso a la plataforma.
-  - Los datos de los anuncios y usuarios deben almacenarse de forma cifrada.
-
-## HU14: Registro de usuario
+## HU12: Registro de usuario
 - **Descripción**: Como nuevo usuario, quiero poder registrarme en la plataforma proporcionando mis datos, para acceder a las funcionalidades del sistema.
 - **Criterio de aceptación**:
   - El sistema debe permitir el registro con nombre, correo electrónico y contraseña.
   - Se debe validar que el correo electrónico no esté registrado previamente.
   - La contraseña debe cumplir con requisitos mínimos de seguridad (mínimo 8 caracteres, una mayúscula y un número).
 
-## HU15: Inicio de sesión
+## HU13: Inicio de sesión
 - **Descripción**: Como usuario registrado, quiero poder iniciar sesión en la plataforma con mis credenciales, para acceder a mi cuenta de manera segura.
 - **Criterio de aceptación**:
   - El sistema debe permitir iniciar sesión con correo y contraseña.
   - Si las credenciales son incorrectas, se debe mostrar un mensaje de error sin especificar cuál dato es incorrecto.
 
-## HU16: Vista previa de anuncios
+## HU14: Vista previa de anuncios
 - **Descripción**: Como usuario, quiero ver una vista previa de mis anuncios antes de publicarlos, para asegurarme de que se vean correctamente.
 
 - **Criterios de aceptación**:
@@ -111,32 +98,45 @@
   - La vista previa debe reflejar cómo se verá en diferentes redes sociales.
   - Se debe permitir hacer ajustes antes de la publicación final.
 
-## HUNF17: Optimización del rendimiento del sistema
-- **Descripción**: Como usuario, quiero que la plataforma cargue rápidamente, para navegar y gestionar mis anuncios sin demoras.
-- **Criterios de aceptación**:
-  - Las páginas deben cargarse en menos de 3 segundos en condiciones normales de red.
-  - Se debe optimizar la carga de imágenes y archivos estáticos mediante compresión.
-  - Se debe minimizar el uso de consultas pesadas en la base de datos.
-
-## HUNF18: Optimización del consumo de API de redes sociales
-- **Descripción**: Como desarrollador, quiero optimizar las llamadas a las APIs de Meta y Google Ads, para reducir costos y mejorar la eficiencia del sistema.
-- **Criterios de aceptación**:
-  - Se deben agrupar las solicitudes para reducir el número de llamadas a la API.
-  - Se debe implementar almacenamiento en caché de datos de anuncios ya consultados.
-  - Se debe manejar eficientemente los errores de API para evitar bloqueos de cuenta.
-  - Se debe registrar y monitorear el uso de la API para detectar cuellos de botella.
-
-## HU19: Segmentación inteligente con Machine Learning
+## HU15: Segmentación inteligente con Machine Learning
 - **Descripción**: Como usuario, quiero que el sistema utilice Machine Learning para recomendar la mejor segmentación de mi anuncio, para maximizar su alcance y efectividad.
 - **Criterios de aceptación**:
   - El sistema debe analizar datos históricos de anuncios y su rendimiento para generar recomendaciones de segmentación.
   - Se deben considerar factores como edad, ubicación, intereses y comportamiento de usuarios en campañas anteriores.
   - El usuario debe poder aceptar, modificar o descartar la segmentación recomendada.
 
-## HU20: API centralizada para la publicación de anuncios en redes sociales
+## HU16: API centralizada para la publicación de anuncios en redes sociales
 - **Descripción**: Como desarrollador, quiero una API centralizada que gestione la publicación de anuncios en múltiples redes sociales, para simplificar la integración y administración de campañas publicitarias.
 - **Criterios de aceptación**:
   - La API debe permitir la publicación de anuncios en Meta y Google Ads desde un solo punto de control.
   - Se debe proporcionar una estructura de datos estandarizada para enviar anuncios sin necesidad de adaptar el formato a cada plataforma.
   - La API debe manejar autenticación segura y permisos para cada red social.
   - Se debe registrar el estado de cada anuncio publicado, indicando si fue exitoso o si hubo errores.
+
+## HUNF117: Interfaz intuitiva
+- **Descripción**: Como usuario, quiero que la interfaz de la plataforma sea clara, moderna e intuitiva, para facilitar la gestión de mis anuncios.
+- **Criterio de aceptación**:
+  - La interfaz debe seguir principios de diseño UX/UI para mejorar la usabilidad.
+  - Los botones y acciones deben estar claramente etiquetados y ser accesibles.
+  - Se debe permitir la navegación fluida entre secciones sin recargar la página.
+
+## HUNF18: Protección y seguridad de los datos
+- **Descripción**: Como usuario, quiero que mis datos y anuncios estén protegidos, para evitar accesos no autorizados y cumplir con normativas de seguridad.
+- **Criterio de aceptación**:
+  - Se debe implementar autenticación segura para el acceso a la plataforma.
+  - Los datos de los anuncios y usuarios deben almacenarse de forma cifrada.
+
+## HUNF19: Optimización del rendimiento del sistema
+- **Descripción**: Como usuario, quiero que la plataforma cargue rápidamente, para navegar y gestionar mis anuncios sin demoras.
+- **Criterios de aceptación**:
+  - Las páginas deben cargarse en menos de 3 segundos en condiciones normales de red.
+  - Se debe optimizar la carga de imágenes y archivos estáticos mediante compresión.
+  - Se debe minimizar el uso de consultas pesadas en la base de datos.
+
+## HUNF20: Optimización del consumo de API de redes sociales
+- **Descripción**: Como desarrollador, quiero optimizar las llamadas a las APIs de Meta y Google Ads, para reducir costos y mejorar la eficiencia del sistema.
+- **Criterios de aceptación**:
+  - Se deben agrupar las solicitudes para reducir el número de llamadas a la API.
+  - Se debe implementar almacenamiento en caché de datos de anuncios ya consultados.
+  - Se debe manejar eficientemente los errores de API para evitar bloqueos de cuenta.
+  - Se debe registrar y monitorear el uso de la API para detectar cuellos de botella.
