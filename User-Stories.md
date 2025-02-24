@@ -30,12 +30,22 @@
   - El sistema debe permitir seleccionar una fecha y hora de publicación.
   - El anuncio debe publicarse automáticamente en la fecha programada.
 
-## HU6: Integrar con API de redes sociales
-- **Descripción**: Como usuario, quiero que mis anuncios se publiquen automáticamente en redes sociales como Meta y Google Ads, para maximizar el alcance de mis campañas.
-- **Criterio de aceptación**:
-  - El sistema debe conectarse con las APIs de Meta y Google Ads.
-  - La publicación del anuncio debe reflejarse en la red social seleccionada.
-  - Se debe registrar el estado de la publicación en la plataforma.
+## HU6: Conexión con API de Meta y Google Ads
+- **Descripción**: Como usuario, quiero conectar mi cuenta con Meta y Google Ads, para autorizar la publicación de mis anuncios en estas plataformas.
+
+- **Criterios de aceptación**:
+  - El sistema debe permitir al usuario vincular su cuenta de Meta y Google Ads.
+  - Se debe mostrar un mensaje de confirmación cuando la integración sea exitosa.
+  - Si hay un error en la conexión, se debe mostrar un mensaje claro con el error.
+
+## HU7: Publicación automática de anuncios en redes sociales
+- **Descripción**: Como usuario, quiero que mis anuncios se publiquen automáticamente en las redes sociales conectadas, para maximizar su alcance.
+
+- **Criterios de aceptación**:
+  - El sistema debe permitir seleccionar en qué plataformas se publicará el anuncio.
+  - La publicación debe realizarse automáticamente en la fecha y hora programada.
+  - Se debe verificar si la publicación fue exitosa y reflejar su estado en la plataforma.
+  - Si la publicación falla, se debe notificar al usuario con detalles del error.
 
 ## HU7: Configurar reglas de publicación
 - **Descripción**: Como usuario, quiero definir reglas de publicación, como segmentación por audiencia y restricciones horarias, para optimizar el impacto de mis anuncios.
