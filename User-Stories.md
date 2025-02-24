@@ -47,7 +47,7 @@
   - Se debe verificar si la publicación fue exitosa y reflejar su estado en la plataforma.
   - Si la publicación falla, se debe notificar al usuario con detalles del error.
 
-## HU7: Configurar reglas de publicación
+## HU8: Configurar reglas de publicación
 - **Descripción**: Como usuario, quiero definir reglas de publicación, como segmentación por audiencia y restricciones horarias, para optimizar el impacto de mis anuncios.
 - **Criterio de aceptación**:
   - El sistema debe permitir configurar audiencias objetivo basadas en ubicación, edad e intereses.
@@ -55,21 +55,21 @@
   - La configuración debe guardarse correctamente y aplicarse a los anuncios programados.
   - Se debe mostrar un resumen de las reglas configuradas antes de aplicar los cambios.
 
-## HU8: Dashboard de interacciones
+## HU9: Dashboard de interacciones
 - **Descripción**: Como usuario, quiero ver un tablero con métricas en tiempo real sobre el rendimiento de mis anuncios, para evaluar su impacto.
 - **Criterio de aceptación**:
   - El dashboard debe mostrar impresiones, clics y conversiones de los anuncios.
   - Se debe actualizar la información en tiempo real o con intervalos predefinidos.
   - Se debe permitir exportar los datos en formato CSV.
 
-## HU9: Notificaciones automáticas
+## HU10: Notificaciones automáticas
 - **Descripción**: Como usuario, quiero recibir notificaciones automáticas sobre el desempeño de mis anuncios, para tomar decisiones oportunas.
 - **Criterio de aceptación**:
   - Se debe enviar una notificación cuando un anuncio alcance cierto número de clics o impresiones.
   - El usuario debe poder configurar alertas personalizadas.
   - Si un anuncio tiene un bajo rendimiento, se debe notificar al usuario con recomendaciones.
 
-## HU10: Reportes detallados de rendimiento
+## HU11: Reportes detallados de rendimiento
 - **Descripción**: Como usuario, quiero generar reportes detallados del rendimiento de mis anuncios, para analizar resultados y mejorar mis estrategias.
 - **Criterio de aceptación**:
   - Se debe permitir generar reportes con métricas clave (clics, impresiones, conversiones).
@@ -77,33 +77,33 @@
   - Se debe ofrecer la opción de exportar reportes en formatos CSV.
   - Los reportes deben incluir gráficos visuales para facilitar la interpretación de datos.
 
-## HUNF11: Interfaz intuitiva
+## HUNF12: Interfaz intuitiva
 - **Descripción**: Como usuario, quiero que la interfaz de la plataforma sea clara, moderna e intuitiva, para facilitar la gestión de mis anuncios.
 - **Criterio de aceptación**:
   - La interfaz debe seguir principios de diseño UX/UI para mejorar la usabilidad.
   - Los botones y acciones deben estar claramente etiquetados y ser accesibles.
   - Se debe permitir la navegación fluida entre secciones sin recargar la página.
 
-## HUNF12: Protección y seguridad de los datos
+## HUNF13: Protección y seguridad de los datos
 - **Descripción**: Como usuario, quiero que mis datos y anuncios estén protegidos, para evitar accesos no autorizados y cumplir con normativas de seguridad.
 - **Criterio de aceptación**:
   - Se debe implementar autenticación segura para el acceso a la plataforma.
   - Los datos de los anuncios y usuarios deben almacenarse de forma cifrada.
 
-## HU13: Registro de usuario
+## HU14: Registro de usuario
 - **Descripción**: Como nuevo usuario, quiero poder registrarme en la plataforma proporcionando mis datos, para acceder a las funcionalidades del sistema.
 - **Criterio de aceptación**:
   - El sistema debe permitir el registro con nombre, correo electrónico y contraseña.
   - Se debe validar que el correo electrónico no esté registrado previamente.
   - La contraseña debe cumplir con requisitos mínimos de seguridad (mínimo 8 caracteres, una mayúscula y un número).
 
-## HU14: Inicio de sesión
+## HU15: Inicio de sesión
 - **Descripción**: Como usuario registrado, quiero poder iniciar sesión en la plataforma con mis credenciales, para acceder a mi cuenta de manera segura.
 - **Criterio de aceptación**:
   - El sistema debe permitir iniciar sesión con correo y contraseña.
   - Si las credenciales son incorrectas, se debe mostrar un mensaje de error sin especificar cuál dato es incorrecto.
 
-## HU15: Vista previa de anuncios
+## HU16: Vista previa de anuncios
 - **Descripción**: Como usuario, quiero ver una vista previa de mis anuncios antes de publicarlos, para asegurarme de que se vean correctamente.
 
 - **Criterios de aceptación**:
