@@ -2,3 +2,4 @@
 
 - [Requirements](Requirements)
 - [User Stories](User-Stories)
+- [Weekly](Weekly)
