@@ -37,5 +37,3 @@ Esta semana repartimos entre todos las funcionalidades a realizar y comenzaremos
 
 ## Is there an obstacle?
 Por ahora no tengo ningún inconveniente o duda con el desarrollo del trabajo.
-***
-# March 4 / 2025
