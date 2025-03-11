@@ -1,9 +1,14 @@
 # Santiago Gómez Ospina
+
 ## What did you do last week?
+Finished Deliverable 1 of the project, specifically the user story mapping and the user stories using the template and validation criteria.
 
 ## What will you do this week?
+Sprint planning, assigning each requirement to work with my teammates.
 
 ## Is there an obstacle?
+Defining the architecture and learning the technologies needed to implement these requirements, such as Tailwind or some Django features.
+
 
 ***
 
