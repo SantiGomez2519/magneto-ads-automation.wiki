@@ -1,9 +1,14 @@
 # Santiago Gómez Ospina
+
 ## What did you do last week?
+I worked on the assigned requirement with my teammate Daniel, planning the diagrams and Deliverable 2 of the project.
 
 ## What will you do this week?
+Finish the assigned requirements and work on the deliverable. Depending on the teacher's instructions about the sprint, we will replan the sprint.
 
 ## Is there an obstacle?
+There is some confusion about which sprint we are currently in, making sprint planning difficult for us.
+
 
 ***
 
