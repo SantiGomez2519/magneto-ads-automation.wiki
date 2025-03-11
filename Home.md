@@ -7,5 +7,7 @@
 
 ## Weekly Meetings
 
+- [Weekly 1: 18/02/2025](Weekly-1)
+- [Weekly 2: 25/02/2025](Weekly-2)
 - [Weekly 3: 04/03/2025](Weekly-3)
 - [Weekly 4: 11/03/2025](Weekly-4)
