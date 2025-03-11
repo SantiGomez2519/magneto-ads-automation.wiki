@@ -1,5 +1,7 @@
 # Welcome to the Magneto-ADS-Automation wiki!
 
+## Activities
+
 - [Requirements](Requirements)
 - [User Stories](User-Stories)
 
