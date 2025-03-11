@@ -29,11 +29,12 @@ Defining the architecture and learning the technologies needed to implement thes
 
 ***
 # Lucas Higuita Bedoya
+
 ## What did you do last week?
-En conjunto con mi equipo nos colocamos en la tarea de terminar el primer entregable del proyecto. Yo estuve encargado de realizar ciertos diagramas y tratar de apoyar al equipo en lo que se necesitará.
+Together with my team, we worked on completing the first deliverable of the project. I was responsible for creating certain diagrams and supporting the team with whatever was needed.
 
 ## What will you do this week?
-Esta semana repartimos entre todos las funcionalidades a realizar y comenzaremos el proceso de desarrollo mientras se nos entrega la plantilla para este SPRINT 1.
+This week, we distributed the functionalities among all team members, and we will begin the development process while waiting for the template for SPRINT 1.
 
 ## Is there an obstacle?
-Por ahora no tengo ningún inconveniente o duda con el desarrollo del trabajo.
+For now, I have no issues or doubts regarding the development of the work.
