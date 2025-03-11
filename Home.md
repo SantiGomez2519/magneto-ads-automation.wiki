@@ -2,4 +2,7 @@
 
 - [Requirements](Requirements)
 - [User Stories](User-Stories)
-- [Weekly](Weekly)
+
+## Weekly Meetings
+
+- [Weekly 3](Weekly-3)
