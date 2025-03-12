@@ -1,12 +1,20 @@
-- **R1**: Crear AD
-- **R2**: Editar AD
-- **R3**: Listar ADS
-- **R4**: Eliminar AD
-- **R5**: Programar publicación automática
-- **R6**: Integrar con API de redes sociales
-- **R7**: Configurar reglas de publicación
-- **R8**: Dashboard de interacciones
-- **R9**: Notificaciones automáticas
-- **R10**: Reportes detallados de rendimiento
-- **R11**: Interfaz intuitiva
-- **R12**: Protección y seguridad de los datos
+- **HU1**: Create AD
+- **HU2**: Edit AD
+- **HU3**: List ADS
+- **HU4**: Delete AD
+- **HU5**: Schedule Automatic Publishing
+- **HU6**: Connect with Meta and Google Ads API
+- **HU7**: Automatic Ad Publishing on Social Media
+- **HU8**: Configure Publishing Rules
+- **HU9**: Interaction Dashboard
+- **HU10**: Automatic Notifications
+- **HU11**: Detailed Performance Reports
+- **HU12**: Credential Management by Administrator
+- **HU13**: Login
+- **HU14**: Ad Preview
+- **HU15**: Smart Segmentation with Machine Learning
+- **HU16**: Centralized API for Ad Publishing on Social Media
+- **HUNF17**: Intuitive Interface
+- **HUNF18**: Data Protection and Security
+- **HUNF19**: System Performance Optimization
+- **HUNF20**: API Optimization for Social Media Integration
