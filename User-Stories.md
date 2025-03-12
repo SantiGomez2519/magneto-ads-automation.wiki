@@ -1,43 +1,43 @@
-## HU1: Create AD
+## US1: Create AD
 - **Description**: As a user, I want to create a new ad by entering details such as title, description, image, and duration, to start an advertising campaign in a structured way.
 - **Acceptance Criteria**: 
   - The system must allow entering a title, description, and image.
   - The ad must be correctly saved in the database.
   - The system must not allow the creation of ads without mandatory fields.
 
-## HU2: Edit AD
+## US2: Edit AD
 - **Description**: As a user, I want to modify the details of an existing ad to correct information or update the campaign strategy.
 - **Acceptance Criteria**:
   - The system must allow editing the fields of an existing ad.
   - The changes must be correctly saved in the database.
 
-## HU3: List ADS
+## US3: List ADS
 - **Description**: As a user, I want to view a list of all my created ads, along with their statuses, to better manage my advertising campaigns.
 - **Acceptance Criteria**:
   - The system must display a list of created ads.
   - The list must include key information: title, status, and publication date.
 
-## HU4: Delete AD
+## US4: Delete AD
 - **Description**: As a user, I want to delete outdated or incorrect ads to maintain efficient control of my active campaigns.
 - **Acceptance Criteria**:
   - It must be possible to delete ads that have been created.
   - Deleted ads must not appear in the active ads list.
   - The deletion must be recorded in the activity history.
 
-## HU5: Schedule Automatic Publishing
+## US5: Schedule Automatic Publishing
 - **Description**: As a user, I want to schedule the date and time for publishing my ads to automate their launch without manual intervention.
 - **Acceptance Criteria**:
   - The system must allow selecting a publication date and time.
   - The ad must be published automatically at the scheduled date and time.
 
-## HU6: Connect with Meta and Google Ads API
+## US6: Connect with Meta and Google Ads API
 - **Description**: As a user, I want to connect my account with Meta and Google Ads to authorize the publication of my ads on these platforms.
 - **Acceptance Criteria**:
   - The system must allow the user to link their Meta and Google Ads accounts.
   - A confirmation message must be displayed when the integration is successful.
   - If there is a connection error, a clear error message must be shown.
 
-## HU7: Automatic Ad Publishing on Social Media
+## US7: Automatic Ad Publishing on Social Media
 - **Description**: As a user, I want my ads to be automatically published on connected social media platforms to maximize their reach.
 - **Acceptance Criteria**:
   - The system must allow selecting which platforms the ad will be published on.
@@ -45,7 +45,7 @@
   - The system must verify if the publication was successful and reflect its status.
   - If the publication fails, the user must be notified with error details.
 
-## HU8: Configure Publishing Rules
+## US8: Configure Publishing Rules
 - **Description**: As a user, I want to define publishing rules, such as audience segmentation and time restrictions, to optimize the impact of my ads.
 - **Acceptance Criteria**:
   - The system must allow configuring target audiences based on location, age, and interests.
@@ -53,21 +53,21 @@
   - The configuration must be correctly saved and applied to scheduled ads.
   - A summary of the configured rules must be displayed before applying the changes.
 
-## HU9: Interaction Dashboard
+## US9: Interaction Dashboard
 - **Description**: As a user, I want to see a dashboard with real-time metrics on my ads' performance to evaluate their impact.
 - **Acceptance Criteria**:
   - The dashboard must display impressions, clicks, and conversions.
   - The information must be updated in real-time or at predefined intervals.
   - It must be possible to export data in CSV format.
 
-## HU10: Automatic Notifications
+## US10: Automatic Notifications
 - **Description**: As a user, I want to receive automatic notifications about my ads' performance to make timely decisions.
 - **Acceptance Criteria**:
   - A notification must be sent when an ad reaches a certain number of clicks or impressions.
   - The user must be able to configure custom alerts.
   - If an ad has low performance, the user must be notified with recommendations.
 
-## HU11: Detailed Performance Reports
+## US11: Detailed Performance Reports
 - **Description**: As a user, I want to generate detailed reports on my ads' performance to analyze results and improve my strategies.
 - **Acceptance Criteria**:
   - It must be possible to generate reports with key metrics (clicks, impressions, conversions).
@@ -75,33 +75,33 @@
   - Reports must be exportable in CSV format.
   - Reports must include visual graphs to facilitate data interpretation.
 
-## HU12: Credential Management by Administrator
+## US12: Credential Management by Administrator
 - **Description**: As an administrator, I want to generate and assign access credentials to authorized users to ensure that only permitted individuals can access the platform.
 - **Acceptance Criteria**:
   - The system must allow administrators to create new user accounts and assign credentials.
   - Only users with credentials generated by the administrator can log into the platform.
 
-## HU13: Login
+## US13: Login
 - **Description**: As a registered user, I want to log into the platform with my credentials to access my account securely.
 - **Acceptance Criteria**:
   - The system must allow login using email and password.
   - If credentials are incorrect, an error message must be displayed without specifying which field is incorrect.
 
-## HU14: Ad Preview
+## US14: Ad Preview
 - **Description**: As a user, I want to see a preview of my ads before publishing them to ensure they appear correctly.
 - **Acceptance Criteria**:
   - A preview of the ad must be displayed with its image and text.
   - The preview must reflect how it will appear on different social media platforms.
   - Adjustments must be allowed before final publication.
 
-## HU15: Smart Segmentation with Machine Learning
+## US15: Smart Segmentation with Machine Learning
 - **Description**: As a user, I want the system to use Machine Learning to recommend the best ad segmentation to maximize reach and effectiveness.
 - **Acceptance Criteria**:
   - The system must analyze historical ad data and performance to generate segmentation recommendations.
   - Factors such as age, location, interests, and past campaign behavior must be considered.
   - The user must be able to accept, modify, or discard the recommended segmentation.
 
-## HU16: Centralized API for Ad Publishing on Social Media
+## US16: Centralized API for Ad Publishing on Social Media
 - **Description**: As a developer, I want a centralized API to manage ad publishing on multiple social media platforms to simplify integration and campaign management.
 - **Acceptance Criteria**:
   - The API must allow ad publishing on Meta and Google Ads from a single control point.
@@ -109,27 +109,27 @@
   - The API must handle secure authentication and permissions for each social media platform.
   - The status of each published ad must be recorded, indicating success or errors.
 
-## HUNF17: Intuitive Interface
+## NFUS17: Intuitive Interface
 - **Description**: As a user, I want the platform interface to be clear, modern, and intuitive to facilitate ad management.
 - **Acceptance Criteria**:
   - The interface must follow UX/UI design principles to improve usability.
   - Buttons and actions must be clearly labeled and accessible.
   - Navigation between sections must be smooth without requiring page reloads.
 
-## HUNF18: Data Protection and Security
+## NFUS18: Data Protection and Security
 - **Description**: As a user, I want my data and ads to be protected to prevent unauthorized access and comply with security regulations.
 - **Acceptance Criteria**:
   - Secure authentication must be implemented for platform access.
   - Ad and user data must be stored in an encrypted manner.
 
-## HUNF19: System Performance Optimization
+## NFUS19: System Performance Optimization
 - **Description**: As a user, I want the platform to load quickly to navigate and manage my ads without delays.
 - **Acceptance Criteria**:
   - Pages must load in less than 3 seconds under normal network conditions.
   - Image and static file loading must be optimized using compression.
   - Heavy database queries must be minimized.
 
-## HUNF20: API Optimization for Social Media Integration
+## NFUS20: API Optimization for Social Media Integration
 - **Description**: As a developer, I want to optimize API calls to Meta and Google Ads to reduce costs and improve system efficiency.
 - **Acceptance Criteria**:
   - Requests must be grouped to reduce the number of API calls.
