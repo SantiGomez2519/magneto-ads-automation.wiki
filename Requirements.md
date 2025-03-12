@@ -1,20 +1,20 @@
-- **UH1**: Create AD
-- **UH2**: Edit AD
-- **UH3**: List ADS
-- **UH4**: Delete AD
-- **UH5**: Schedule Automatic Publishing
-- **UH6**: Connect with Meta and Google Ads API
-- **UH7**: Automatic Ad Publishing on Social Media
-- **UH8**: Configure Publishing Rules
-- **UH9**: Interaction Dashboard
-- **UH10**: Automatic Notifications
-- **UH11**: Detailed Performance Reports
-- **UH12**: Credential Management by Administrator
-- **UH13**: Login
-- **UH14**: Ad Preview
-- **UH15**: Smart Segmentation with Machine Learning
-- **UH16**: Centralized API for Ad Publishing on Social Media
-- **NFUH17**: Intuitive Interface
-- **NFUH18**: Data Protection and Security
-- **NFUH19**: System Performance Optimization
-- **NFUH20**: API Optimization for Social Media Integration
+- **US1**: Create AD
+- **US2**: Edit AD
+- **US3**: List ADS
+- **US4**: Delete AD
+- **US5**: Schedule Automatic Publishing
+- **US6**: Connect with Meta and Google Ads API
+- **US7**: Automatic Ad Publishing on Social Media
+- **US8**: Configure Publishing Rules
+- **US9**: Interaction Dashboard
+- **US10**: Automatic Notifications
+- **US11**: Detailed Performance Reports
+- **US12**: Credential Management by Administrator
+- **US13**: Login
+- **US14**: Ad Preview
+- **US15**: Smart Segmentation with Machine Learning
+- **US16**: Centralized API for Ad Publishing on Social Media
+- **NFUS17**: Intuitive Interface
+- **NFUS18**: Data Protection and Security
+- **NFUS19**: System Performance Optimization
+- **NFUS20**: API Optimization for Social Media Integration
