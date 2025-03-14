@@ -22,10 +22,13 @@ Defining the architecture and learning the technologies needed to implement thes
 ***
 # Andrés Felipe Garnica Roa
 ## What did you do last week?
+Together with my team, we worked on completing the first deliverable of the project. I was responsible for creating the context diagram, transcribing the brainstorming session, exploring background information and similar applications, drafting the product vision template, and defining the goal.
 
 ## What will you do this week?
+Sprint planning, assigning each requirement to work with my teammates.
 
 ## Is there an obstacle?
+I have no prior knowledge of design patterns or the APIs we plan to work with.
 
 ***
 # Lucas Higuita Bedoya
