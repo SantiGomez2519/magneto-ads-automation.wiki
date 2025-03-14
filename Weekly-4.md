@@ -22,10 +22,15 @@ There is some confusion about which sprint we are currently in, making sprint pl
 ***
 # Andrés Felipe Garnica Roa
 ## What did you do last week?
+My teammate Lucas and I developed two user stories: ADS creation and ADS listing. During the meeting of this week, we defined the approach to tackle Sprint 2 and the structure of the corresponding report.
 
 ## What will you do this week?
+This week, we will continue working on the implementation of user stories aligned with this Sprint. Also, I will continue with the respective research on the Google Ads API and the Strategy design pattern.
 
 ## Is there an obstacle?
+As a team, we are experiencing some confusion regarding the sprint planning we had, so we need to organize it to gain more clarity and work in an orderly manner.
+
+Personally, this is my first time working with Tailwind, so it was a bit challenging for me at the beginning.
 
 ***
 # Lucas Higuita Bedoya
