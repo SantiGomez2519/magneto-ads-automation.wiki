@@ -1,1 +1,5 @@
-b
+In the second weekly meeting, we shifted our focus towards the development of Deliverable 1. We started by defining the software architecture that will serve as the foundation of our solution. Multiple diagrams were created to establish the scope of our project, ensuring a clear definition of the functional and non-functional requirements of our MVP.
+
+Moreover, we worked on defining user stories, a crucial step in understanding the interactions between users and the system. To facilitate this process, we conducted a brainstorming session where we explored key ideas and contributions for development, discussed implementation techniques, and analyzed different solutions to effectively address the challenge of ad automation.
+
+By structuring our project in this way, we aim to ensure a well-defined plan that will guide the development process efficiently while maintaining flexibility to adapt to future requirements.
