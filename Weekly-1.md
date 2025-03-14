@@ -1,1 +1,3 @@
-a
+En esta primera weekly, se aclararon varias dudas sobre las expectativas de Magneto con respecto a la solución a desarrollar. Se propuso y aprobó una solución basada en una API centralizada, que permitirá automatizar la publicación de vacantes a través de tres redes sociales simultáneamente: Meta (Facebook e Instagram) y Google, sin necesidad de interactuar directamente con la API de cada plataforma. 
+
+También se discutió la posibilidad de utilizar el patrón de diseño Strategy para estructurar la solución de manera flexible y escalable, permitiendo adaptar fácilmente la API a diferentes plataformas y cambios en los requisitos. Sin embargo, aún es necesario investigar más sobre este enfoque antes de su implementación. 
