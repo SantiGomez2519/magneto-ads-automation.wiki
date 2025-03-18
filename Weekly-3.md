@@ -14,10 +14,13 @@ Defining the architecture and learning the technologies needed to implement thes
 
 # Daniel Arcila Salazar
 ## What did you do last week?
+I helped my team finishing the deliverable 1, I made the functional mockup, the solution matrix and helped my team with the things they nedded. 
 
 ## What will you do this week?
+We will do ythe planning for the sprint, divide the work and start developing the requirements.
 
 ## Is there an obstacle?
+In this moment I do not have any issues.
 
 ***
 # Andrés Felipe Garnica Roa
