@@ -14,10 +14,13 @@ There is some confusion about which sprint we are currently in, making sprint pl
 
 # Daniel Arcila Salazar
 ## What did you do last week?
+We devided ouerselves to be more efficient, so I worked with my teammate Santiago in the requirement that was assigned to us.
 
 ## What will you do this week?
+I will help my teanmate santiago with the requirement and start moving foward with the deliverable 2.
 
 ## Is there an obstacle?
+In this moment I do not have any issues.
 
 ***
 # Andrés Felipe Garnica Roa
