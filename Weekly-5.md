@@ -1,14 +1,45 @@
-# What should we keep doing?
-Correct weekly planning of the tasks to be done, assigning tasks to each team member through a planner, setting deadlines to keep everything organized and on time.
+# Santiago Gómez Ospina
 
-# What should we start doing?
-* Work in sub-groups when necessary for better efficiency in completing the assigned tasks.
-* Share progress through the WhatsApp group so that all team members are up-to-date on the project.
-* Have more communication with the monitor or the assistant of Magneto for technical questions related to the project.
-* Be more committed to the weekly meetings, as some members have not taken them seriously, arrive late, or don’t show up.
+## What did you do last week?
 
 
-# What should we stop doing?
-* Stop leaving everything for the last minute.
-* Stop recording meetings after we’ve already been going for half an hour.
-* Documenting the code in Spanish.
+## What will you do this week?
+
+
+## Is there an obstacle?
+
+
+
+***
+
+# Daniel Arcila Salazar
+## What did you do last week?
+
+
+## What will you do this week?
+
+
+## Is there an obstacle?
+
+
+***
+# Andrés Felipe Garnica Roa
+## What did you do last week?
+
+
+## What will you do this week?
+
+
+## Is there an obstacle?
+
+
+***
+# Lucas Higuita Bedoya
+## What did you do last week?
+My teammate Andrés and I developed one user story: ADS edition. During the meeting of this week, we defined the tasks that each member of the team and we put some deadlines so we can have a little pressure for doing the tasks. 
+
+## What will you do this week?
+This week, we will continue working on the implementation of user stories aligned with this Sprint. Additionally, I will try to finished the pre-conceptual diagram that is the part that was assigned to me.
+
+## Is there an obstacle?
+It's not an obstacle but one of my tasks with my partner Andrés is to implement the API's we are going to use, but we hace no idea how to do that. It's a big challenge for us.
