@@ -25,13 +25,15 @@
 ***
 # Andrés Felipe Garnica Roa
 ## What did you do last week?
+My teammate Lucas and I developed one user story: ADS edition.
 
 
 ## What will you do this week?
+This week, we will continue working on the implementation of user stories aligned with this Sprint, which includes the removal of ads and the implementation of the APIs. I will also make progress on the entity-relationship diagram, which was assigned to me.
 
 
 ## Is there an obstacle?
-
+It's not an obstacle but one of my tasks with my partner Lucas is to implement the API's we are going to use, but we have no idea how to do that. It's a big challenge for us.
 
 ***
 # Lucas Higuita Bedoya
