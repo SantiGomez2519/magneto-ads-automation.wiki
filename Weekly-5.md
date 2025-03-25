@@ -2,12 +2,15 @@
 
 ## What did you do last week?
 
+I finished with my teammate Daniel the two assigned user stories to finish the first half of the sprint.
 
 ## What will you do this week?
 
+Starting the new assigned user stories and work in my assigned diagrams, the class diagram and the architecture styles
 
 ## Is there an obstacle?
 
+None
 
 
 ***
