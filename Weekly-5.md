@@ -17,13 +17,13 @@ None
 
 # Daniel Arcila Salazar
 ## What did you do last week?
-
+We organized ourselves for the next sprint assigning the requirements and tasks, and finished with Santiago 2 of the assigned requirements.
 
 ## What will you do this week?
-
+I will work on the components diagram, search information on how to do a dashboard and start with the code.
 
 ## Is there an obstacle?
-
+no there is no obstacles.
 
 ***
 # Andrés Felipe Garnica Roa
