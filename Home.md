@@ -10,6 +10,7 @@
 - [Product Vision Board](Product-Vision-Board)
 - [User Story Map](User-Story-Map)
 - [Solution Matrix](Solution-Matrix)
+- [ER-Diagram](ER-Diagram)
 
 ## Weekly Meetings
 
