@@ -1,12 +1,13 @@
 # Santiago Gómez Ospina
 
 ## What did you do last week?
-
+I worked in the class diagram and the architecture styles that we will work in the project.
 
 ## What will you do this week?
-
+Continue working in my assigned requirement and finish the task mentioned before.
 
 ## Is there an obstacle?
+Distribute the time with the other courses and projects.
 
 
 ***
