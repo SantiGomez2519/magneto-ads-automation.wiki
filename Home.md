@@ -21,6 +21,7 @@
 - [Weekly 4: 11/03/2025](Weekly-4)
 - [Weekly 5: 18/03/2025](Weekly-5)
 - [Weekly 6: 25/03/2025](Weekly-6)
+- [Weekly 7: 01/04/2025](Weekly-7)
 
 ## Retrospectives
 
