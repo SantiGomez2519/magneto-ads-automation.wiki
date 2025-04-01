@@ -11,6 +11,7 @@
 - [User Story Map](User-Story-Map)
 - [Solution Matrix](Solution-Matrix)
 - [ER-Diagram](ER-Diagram)
+- [Class Diagram](Class-Diagram)
 
 ## Weekly Meetings
 
