@@ -14,13 +14,13 @@ Distribute the time with the other courses and projects.
 
 # Daniel Arcila Salazar
 ## What did you do last week?
-
+I worked on the component diagram and doing some examples of dashboards.
 
 ## What will you do this week?
-
+I will finish the component diagram and work in the actual dashboard for the project.
 
 ## Is there an obstacle?
-
+There are some obstacles with the API and the dashboard.
 
 ***
 # Andrés Felipe Garnica Roa
