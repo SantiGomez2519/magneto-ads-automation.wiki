@@ -12,6 +12,7 @@
 - [Solution Matrix](Solution-Matrix)
 - [ER-Diagram](ER-Diagram)
 - [Class Diagram](Class-Diagram)
+- [Components Diagram](Components-Diagram)
 
 ## Weekly Meetings
 
