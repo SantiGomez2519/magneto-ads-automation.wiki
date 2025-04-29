@@ -1,12 +1,12 @@
 # Santiago Gómez Ospina
 
-## What Did You Do Last Week?
+## What did you do last week?
 Started sprint planning by reviewing all the requirements developed during the previous sprint, validating the acceptance criteria, and checking all implemented functionalities.
 
-## What Will You Do This Week?
+## What will you do this week?
 Finish sprint planning and begin working on the user stories to be developed in the final sprint. Create a strategy for completing these tasks and conduct a retrospective of the previous sprint.
 
-## Is There an Obstacle?
+## Is there an obstacle?
 Communication during the last weekly meeting—only two teammates were able to attend the sinchronic session for various reasons.
 
 
