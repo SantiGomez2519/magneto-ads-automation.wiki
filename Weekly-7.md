@@ -1,12 +1,12 @@
 # Santiago Gómez Ospina
-
 ## What did you do last week?
 
 
 ## What will you do this week?
 
+
 ## Is there an obstacle?
-None.
+
 
 ***
 
@@ -16,10 +16,10 @@ I continued working on the interactions dashboard, did some research on how to d
 
 
 ## What will you do this week?
-
+I will finish the interactions dashboard and start working on the detailed performance reports.
 
 ## Is there an obstacle?
-
+None.
 
 ***
 # Andrés Felipe Garnica Roa
