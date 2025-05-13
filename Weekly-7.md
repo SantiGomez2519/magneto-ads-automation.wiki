@@ -5,14 +5,14 @@
 
 ## What will you do this week?
 
-
 ## Is there an obstacle?
-
+None.
 
 ***
 
 # Daniel Arcila Salazar
 ## What did you do last week?
+I continued working on the interactions dashboard, did some research on how to do detailed performance reports, and fixed the problem with npm.
 
 
 ## What will you do this week?
